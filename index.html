@@ -1,0 +1,235 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Website</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --yellow: #ffe000;
+  --black: #050505;
+  --white: #eeeeee;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: var(--black);
+  color: var(--white);
+  font-family: 'VT323', monospace;
+  font-size: 23px;
+  background-image:
+    radial-gradient(circle at 20px 20px, #252525 2px, transparent 3px),
+    repeating-linear-gradient(120deg, transparent 0 45px, #111 46px 48px);
+  background-size: 65px 65px, 100px 100px;
+}
+
+header {
+  height: 68px;
+  border-bottom: 2px solid var(--yellow);
+  background: #050505;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+header h1 {
+  font-family: 'Press Start 2P', monospace;
+  color: var(--yellow);
+  font-size: 19px;
+  text-align: center;
+}
+
+.menu-button {
+  position: absolute;
+  left: 12px;
+  background: transparent;
+  border: 2px solid var(--yellow);
+  color: var(--yellow);
+  border-radius: 12px;
+  font-size: 25px;
+  cursor: pointer;
+  width: 45px;
+  height: 45px;
+}
+
+nav {
+  display: none;
+  position: absolute;
+  top: 68px;
+  left: 0;
+  background: #080808;
+  border: 1px solid var(--yellow);
+  padding: 20px;
+  width: 220px;
+}
+
+nav.open {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+nav a {
+  color: var(--yellow);
+  text-decoration: none;
+}
+
+main {
+  max-width: 850px;
+  margin: auto;
+  padding: 25px 22px 80px;
+}
+
+.logo {
+  width: 190px;
+  height: 145px;
+  margin: 5px auto 35px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 100px;
+  color: white;
+  text-shadow: 0 0 15px #ffffff44;
+}
+
+h2 {
+  color: var(--yellow);
+  font-family: 'Press Start 2P', monospace;
+  font-size: 24px;
+  text-align: center;
+  margin: 35px 0 25px;
+  line-height: 1.7;
+}
+
+p {
+  line-height: 1.3;
+  margin: 16px 0;
+}
+
+section {
+  scroll-margin-top: 85px;
+  margin-bottom: 55px;
+}
+
+.divider {
+  height: 1px;
+  background: #555;
+  margin: 35px 0;
+}
+
+footer {
+  border-top: 2px solid var(--yellow);
+  padding: 25px;
+  text-align: center;
+  color: #777;
+}
+
+@media(max-width: 600px) {
+  header h1 {
+    font-size: 12px;
+  }
+
+  h2 {
+    font-size: 17px;
+  }
+
+  main {
+    padding: 20px 17px 60px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <button class="menu-button" onclick="toggleMenu()">☰</button>
+  <h1>MY WEBSITE</h1>
+
+  <nav id="menu">
+    <a href="#welcome" onclick="toggleMenu()">WELCOME</a>
+    <a href="#introduction" onclick="toggleMenu()">INTRODUCTION</a>
+    <a href="#updates" onclick="toggleMenu()">UPDATES</a>
+    <a href="#about" onclick="toggleMenu()">ABOUT</a>
+  </nav>
+</header>
+
+<main>
+
+<div class="logo">⬡</div>
+
+<section id="welcome">
+  <h2>WELCOME ♥</h2>
+
+  <p>
+    Welcome to my little corner of the internet!
+    Feel free to explore and have a look around.
+  </p>
+
+  <p>
+    This website is currently under construction.
+    More things will be added soon!
+  </p>
+</section>
+
+<div class="divider"></div>
+
+<section id="introduction">
+  <h2>INTRODUCTION</h2>
+
+  <p>
+    Hey everyone! Welcome to my website.
+    This is where I'll share my projects,
+    interests, news and other random things.
+  </p>
+
+  <p>
+    Thanks for visiting!
+  </p>
+</section>
+
+<div class="divider"></div>
+
+<section id="updates">
+  <h2>UPDATES</h2>
+
+  <p>[01] Website created.</p>
+  <p>[02] More updates coming soon...</p>
+</section>
+
+<div class="divider"></div>
+
+<section id="about">
+  <h2>ABOUT</h2>
+
+  <p>
+    A little website made for fun.
+    Stay tuned for more!
+  </p>
+</section>
+
+</main>
+
+<footer>
+  © 2026 MY WEBSITE
+</footer>
+
+<script>
+function toggleMenu() {
+  document.getElementById("menu").classList.toggle("open");
+}
+</script>
+
+</body>
+</html>
